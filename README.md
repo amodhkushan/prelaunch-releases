@@ -1,6 +1,6 @@
 <div align="center">
 
-# Prelaunch Web Tester by Averro
+# Prelaunch by Averro
 
 **An all-in-one offline-capable desktop website diagnostics, pre-deployment auditing, and quality assurance suite for Windows.**
 
@@ -9,7 +9,7 @@
 [![Runtime](https://img.shields.io/badge/Self--Contained-Zero%20External%20Dependencies-111827?style=for-the-badge)](#architecture--bundled-runtime)
 [![Built By](https://img.shields.io/badge/Built%20By-Averro-FF5722?style=for-the-badge)](#about-averro)
 
-[Download Latest Release (v1.0.0)](https://github.com/amodhkushan/prelaunch-releases/releases/latest) • [Installation Guide](#installation) • [Diagnostic Modules](#diagnostic-modules) • [System Requirements](#system-requirements)
+[Download Latest Release (v1.1.0)](https://github.com/amodhkushan/prelaunch-releases/releases/latest) • [Installation Guide](#installation) • [Diagnostic Modules](#diagnostic-modules) • [System Requirements](#system-requirements)
 
 </div>
 
@@ -17,29 +17,32 @@
 
 ## Overview
 
-**Prelaunch Web Tester by Averro** is a standalone Windows desktop application built for web developers, QA engineers, agencies, and site owners to audit local development builds (`http://localhost/...`) and live staging/production websites before launch.
+**Prelaunch by Averro** is a standalone Windows desktop application built for web developers, QA engineers, agencies, and site owners to audit local development builds (`http://localhost/...`) and live staging/production websites before launch.
 
 Rather than juggling multiple browser extensions, online checkers, and command-line scripts, Prelaunch runs a complete six-pillar technical audit in seconds, generates weighted health scores, and stores every test run locally in an embedded database so you can compare progress across builds.
 
-> **Repository Notice:** This public repository serves as the official distribution and release hub for **Prelaunch Web Tester by Averro** Windows installers and release notes.
+> **Repository Notice:** This public repository serves as the official distribution and release hub for **Prelaunch by Averro** Windows installers and release notes.
 
 ---
 
 ## Download
 
-| Release | Platform | Architecture | Package Type | Download |
-| :--- | :--- | :--- | :--- | :--- |
-| **v1.0.0** | Windows 10 / 11 | 64-bit (`x64`) | Standalone NSIS Installer (`.exe`) | [Download from Releases](https://github.com/amodhkushan/prelaunch-releases/releases/latest) |
+| Release | Platform | Architecture | Package Type | File Name | Download |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **v1.1.0** | Windows 10 / 11 | 64-bit (`x64`) | Windows Installer (NSIS `.exe`) | `prelaunch-v1.1.0-setup.exe` | [Download from Releases](https://github.com/amodhkushan/prelaunch-releases/releases/latest) |
+| **v1.1.0** | Windows 10 / 11 | 64-bit (`x64`) | Portable Standalone (`.exe`) | `prelaunch-v1.1.0-portable.exe` | [Download from Releases](https://github.com/amodhkushan/prelaunch-releases/releases/latest) |
 
 ---
 
 ## Key Features
 
-* **Six-Pillar Website Diagnostics:** Run targeted or full-suite audits covering **SEO**, **Performance**, **Security**, **Links**, **Accessibility**, and **Forms** in a single click.
-* **Localhost & Staging Ready:** Directly inspect local development environments (`http://localhost/...`, `127.0.0.1`, XAMPP/WAMP/Docker stacks) as well as public staging and production URLs without external cloud scanners needing public internet access to your machine.
-* **Weighted Overall Scoring:** Receive an instant `0–100` overall readiness score alongside granular per-category scores (`Pass`, `Warning`, and `Fail` indicators) and actionable remediation details.
-* **Persistent Local Test History:** Every scan is automatically recorded in a local SQLite database with timestamps and scores, allowing one-click review of past runs from the sidebar.
-* **Zero-Configuration Standalone Runtime:** Ships with its own embedded desktop shell and self-contained backend runtime—no separate PHP, XAMPP, Node.js, or database installation required on the target PC.
+- **Six-Pillar Website Diagnostics:** Run targeted or full-suite audits covering **SEO**, **Performance**, **Security**, **Links**, **Accessibility**, and **Forms** in a single click.
+- **Exact Issue Locations & Code Snippets:** Every DOM-based check extracts exact HTML line numbers (`DOMNode::getLineNo()`), source file/path or HTTP header names, and offending HTML snippets directly inside the issue card.
+- **AI-Ready Copy Button:** Copy any `Warning` or `Fail` issue in one click as a structured Markdown block (URL, file/line, snippet, details, and suggested fix) ready to paste into any AI assistant or code editor.
+- **Localhost & Staging Ready:** Directly inspect local development environments (`http://localhost/...`, `127.0.0.1`, XAMPP/WAMP/Docker stacks) as well as public staging and production URLs without external cloud scanners needing public internet access to your machine.
+- **Weighted Overall Scoring:** Receive an instant `0–100` overall readiness score alongside granular per-category scores (`Pass`, `Warning`, and `Fail` indicators) and actionable remediation details.
+- **Persistent Local Test History:** Every scan is automatically recorded in a local SQLite database with timestamps and scores, allowing one-click review of past runs from the sidebar.
+- **Zero-Configuration Standalone Runtime:** Ships with its own embedded desktop shell and self-contained backend runtime—no separate PHP, XAMPP, Node.js, or database installation required on the target PC.
 
 ---
 
@@ -58,50 +61,58 @@ Rather than juggling multiple browser extensions, online checkers, and command-l
 
 ## System Requirements
 
-* **Operating System:** Windows 10 (version 1809 or later) or Windows 11 (64-bit)
-* **Processor:** Dual-core x64 processor (Intel Core i3 / AMD Ryzen 3 or newer recommended)
-* **Memory (RAM):** 4 GB minimum (8 GB recommended for large multi-page/asset audits)
-* **Storage:** ~250 MB free disk space for application installation and local SQLite history
-* **Network:** Required only when auditing remote/staging URLs; local `localhost` audits work completely offline
+- **Operating System:** Windows 10 (version 1809 or later) or Windows 11 (64-bit)
+- **Processor:** Dual-core x64 processor (Intel Core i3 / AMD Ryzen 3 or newer recommended)
+- **Memory (RAM):** 4 GB minimum (8 GB recommended for large multi-page/asset audits)
+- **Storage:** ~250 MB free disk space for application installation and local SQLite history
+- **Network:** Required only when auditing remote/staging URLs; local `localhost` audits work completely offline
 
 ---
 
 ## Installation
 
-1. Download the latest Windows installer (`.exe`) from the [**Releases**](https://github.com/amodhkushan/prelaunch-releases/releases/latest) page.
-2. Double-click the downloaded `.exe` file to launch the setup wizard.
+1. Download **`prelaunch-v1.1.0-setup.exe`** (recommended installer) or **`prelaunch-v1.1.0-portable.exe`** (no-install standalone) from the [**Releases**](https://github.com/amodhkushan/prelaunch-releases/releases/latest) page.
+2. Double-click the downloaded `.exe` file to launch the setup wizard (or run directly if using the portable version).
 3. *(Optional)* If **Windows Defender SmartScreen** displays *"Windows protected your PC"* because the community release binary is unsigned, click **More info** → **Run anyway**.
-4. Follow the installer prompts to complete setup, then launch **Prelaunch Web Tester by Averro** from your Desktop shortcut or Windows Start Menu.
+4. Follow the installer prompts to complete setup, then launch **Prelaunch** from your Desktop shortcut or Windows Start Menu.
 
 ---
 
 ## Quick Start Guide
 
-1. **Launch the Application:** Open **Prelaunch Web Tester by Averro** from your Desktop or Start Menu.
+1. **Launch the Application:** Open **Prelaunch** from your Desktop or Start Menu.
 2. **Enter Target URL:** Type your local project URL (e.g., `http://localhost/my-project/`) or staging URL into the top test bar.
 3. **Select Audit Categories:** Keep all six modules checked (**SEO**, **Performance**, **Security**, **Links**, **Accessibility**, **Forms**) or toggle specific categories for focused testing.
 4. **Click `Run`:** Wait a few seconds while Prelaunch fetches, parses, and evaluates the target page.
-5. **Review & Iterate:** Expand any category card in the diagnostics dashboard to inspect individual checks, fix issues in your codebase, and re-run to verify score improvements.
+5. **Review, Copy & Iterate:** Expand any category card to inspect exact file paths, line numbers, HTML snippets, and fix hints—use the **Copy** button on warnings/failures to paste structured context straight into an AI assistant, then re-run to verify score improvements.
 
 ---
 
 ## Architecture & Bundled Runtime
 
-Prelaunch Web Tester is engineered as a self-contained Windows desktop application:
+Prelaunch is engineered as a self-contained Windows desktop application:
 
-* **Desktop Shell:** Electron desktop window with native Windows integration, custom taskbar/window branding, and isolated local execution.
-* **Embedded Diagnostic Engine:** Bundled PHP 8.6 runtime spun up locally on an internal loopback port for fast HTML DOM parsing, HTTP inspection, and parallel check execution.
-* **Local Storage:** Embedded SQLite database storing test history and diagnostic breakdowns locally on the user's machine—your scan history never leaves your PC.
+- **Desktop Shell:** Electron desktop window with native Windows integration, custom taskbar/window branding, and isolated local execution.
+- **Embedded Diagnostic Engine:** Bundled PHP 8.6 runtime spun up locally on an internal loopback port for fast HTML DOM parsing, HTTP inspection, and parallel check execution.
+- **Local Storage:** Embedded SQLite database storing test history and diagnostic breakdowns locally on the user's machine—your scan history never leaves your PC.
 
 ---
 
 ## Changelog
 
+### v1.1.0 — Enhanced Diagnostics & AI-Ready Reporting
+- **Detailed Issue Metadata:** Diagnostic checks now include structured source path/file or response header names, detailed technical explanations, and actionable remediation hints.
+- **Exact Line Numbers:** DOM-based checks (**SEO**, **Accessibility**, **Links**, **Forms**) now extract exact HTML line numbers via `DOMNode::getLineNo()`.
+- **Inline HTML/Code Snippets:** Offending elements are rendered cleanly inside each issue card.
+- **One-Click Copy Button:** Added a **Copy** button on `Warning` and `Fail` issues that copies a structured Markdown block (URL, file/line, snippet, details, and fix) ready for AI assistants.
+- **Cleaner Dashboard UI:** Removed the redundant `Website Diagnostics Dashboard` heading for a tighter, cleaner layout.
+- **Full Backward Compatibility:** Existing SQLite test history from `v1.0.0` continues to load seamlessly.
+
 ### v1.0.0 — Initial Public Release
-* Full six-module website diagnostics engine (**SEO**, **Performance**, **Security**, **Links**, **Accessibility**, **Forms**).
-* Full-width Website Diagnostics Dashboard with expandable check breakdowns and weighted overall health scoring.
-* Persistent local SQLite history sidebar with quick-reload for previous test runs.
-* Official **Averro** desktop branding, custom Windows executable/taskbar iconography, and self-contained NSIS installer.
+- Full six-module website diagnostics engine (**SEO**, **Performance**, **Security**, **Links**, **Accessibility**, **Forms**).
+- Full-width Website Diagnostics Dashboard with expandable check breakdowns and weighted overall health scoring.
+- Persistent local SQLite history sidebar with quick-reload for previous test runs.
+- Official **Averro** desktop branding, custom Windows executable/taskbar iconography, and self-contained NSIS installer.
 
 ---
 
@@ -109,16 +120,16 @@ Prelaunch Web Tester is engineered as a self-contained Windows desktop applicati
 
 Found a bug, false positive in a diagnostic rule, or have a feature request for an upcoming version?
 
-* Open an issue in this repository under the [**Issues**](https://github.com/amodhkushan/prelaunch-releases/issues) tab with:
-  * Your Windows version and app release version (e.g., `v1.0.0`)
-  * The type of target URL tested (`localhost` vs. live HTTPS domain)
-  * Steps to reproduce or screenshots of the diagnostic output
+- Open an issue in this repository under the [**Issues**](https://github.com/amodhkushan/prelaunch-releases/issues) tab with:
+  - Your Windows version and app release version (e.g., `v1.1.0`)
+  - The type of target URL tested (`localhost` vs. live HTTPS domain)
+  - Steps to reproduce or screenshots of the diagnostic output
 
 ---
 
 ## About Averro
 
-**Prelaunch Web Tester** is designed, engineered, and maintained by **Averro**—building practical, developer-focused desktop tools, web utilities, and custom software solutions.
+**Prelaunch** is designed, engineered, and maintained by **Averro**—building practical, developer-focused desktop tools, web utilities, and custom software solutions.
 
 ---
 
